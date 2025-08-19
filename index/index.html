@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="shortcut icon" href="pht/favicon (6).ico">
+    <style>
+        body {
+            background-color: rgb(192, 184, 174);
+        }
+        header {
+            text-align: center;
+            background-color: rgb(70, 13, 122);
+            margin: auto;
+            width: 100%;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            color: rgb(233, 195, 139);
+        }
+        header img {
+            object-fit: cover;
+            border-radius:100px;
+            margin-left: 9%;
+            height:9% ;
+            width: 8%;
+            
+        }
+        nav {
+            background-color: rgb(57, 57, 124);
+            
+        }
+        nav ul {
+            display: flex;
+            justify-content: flex-end;
+            
+        }
+        
+        nav  ul  a {
+            margin-right: 3%;
+            color: azure;
+            padding: 1%;
+            display: block;
+            
+        }
+        section {
+                    background-color: rgb(154, 118, 64);
+                    margin: auto;
+                    font-size: 100%;
+                    text-align: center;
+                    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
+        
+        
+        table tr td img  {
+               object-fit: cover;
+               border-radius: 100%; 
+               height: 40%;    
+               width: 40%; }
+
+               
+            
+    
+                 form {
+            border: 4px solid #000 ;
+            padding: 30px;
+            width: 300px;
+            margin: auto;
+            background-color: bisque;
+            border-radius: 10px;
+             
+        }
+        .submit-btn {
+            margin: auto;
+            padding: 10px 20px;
+              display: block;
+        }
+          </style>
+</head>
+<body>
+    <header>
+        <img src="img/IMG_20250815_145419.jpg" alt="profile"  style="float: left;" class="header img"  >
+        <h1 >ANANYA GUPTA</h1>
+        <p>-my portfolio</p>
+        <p>Web Developer</p>
+    </header>
+    <nav>
+        <ul>
+         <a href="#home">HOME</a>
+               <a href="#about us">ABOUT US </a>
+               <a href="#form">FORM</a>
+                    <a href="#qualification">QUALIFICATION</a>
+                     <a href="#projects">PROJECTS</a>
+                        <a href="#contact us">CONTACT US</a>
+        </ul>
+    </nav>
+    <marquee behavior="alternate" direction="left">
+        <img src="img/ai-tech-businessman-show-virtual-600nw-2253228203.jpg" alt="profile" style="height: 60%;  width: 51%;">
+        <img src="img/business-software-concept-ai-artificial-intelligence.jpg" alt="profile " style="height: 60%; width: 40%;">
+        <img src="img/is_web_development_good_career.jpg" alt="profile" style="height: 60%; width:47% ;">
+        <img src="img/360_F_308697506_9dsBYHXm9FwuW0qcEqimAEXUvzTwfzwe.jpg" alt="profile" style="height: 60%; width: 50%;">
+    </marquee>
+    <section>
+        <table width="100%" id="about us"  >
+            <tr>
+                <td width="30%"><img src="img/download (1).png" alt="" width="100%"></td>
+                <td width="70%">
+                    <h2>ABOUT US</h2>
+                    <p>Hello and welcome to my mini project.This webpage has been created as a part of my Bachelor of Computer Application (BCA) course to practice and improve my Web Develpment skills.The main purpose of this project is to show case the use of HTML in building a simple, clean, and user-friendly webpage.  </p>
+                    <p>As a student, I am passionate about learning new technologies and exploring the world of programming and web design. My mission is to keep improving my coding skills and create project that not only help me in academics but also prepare me for future career opportunities in the IT field. I believe in continuous learning and creativity, and this project is a small step towards achieving my vision of becoming a skilled web developer. </p>
+                </td>
+            </tr>
+         </table>
+    </section> <br>
+    <SECtion style="background-color:  rgb(73, 99, 121); padding: 3%;" id="form">
+<form action="">
+    <h1 style="background-color: aquamarine; text-align: center;" >REGISTRATION</h1>
+    <h2 style="background-color: aqua; text-align: center;">FORM</h2>
+    <label for="">NAME:
+       <input type="text" name="" id=""><br> 
+    </label><br>
+    <label for="">CLASS:
+        <input type="number" name="" id=""><br>
+    </label><br>
+    <label for="">Email:
+        <input type="email" name="" id=""><br>
+    </label><br>
+    <label for="">CONTACT NO. :
+        <input type="number" name="" id=""><br>
+    </label><br>
+    <label for="gender">GENDER:
+        <input type="radio" name="gender" id="">Male
+        <input type="radio" name="gender" id="">Female <br>
+    </label><br>
+    <label for="">GIVE MESSAGE: <br>
+        <textarea rows="4" cols="30" name="" id="">Enter the message here....</textarea>
+        <input type="button" value="DONE"><br>
+    </label><br>
+    <label for="">PASSWORD:
+        <input type="password" name="" id=""><br>
+    </label><br>
+    <label for="">STATE:
+        <select name="" id="">
+            <option value="">Select the option</option>
+            <option value="">DELHI</option>
+            <option value="">MAHARASTRA</option>
+            <option value="">UTTAR PRADESH</option>
+            <option value="">BIHAR</option>
+            <option value="">KERALA</option>
+            <option value="">PANJAB</option>
+            <option value="">HIMACHAL PRADESH</option>
+            <option value="">JAMMU & KASHMIR</option>
+            <option value="">TAMIL NADU</option>
+            <option value="">ASSAM</option>
+            <option value="">GOA</option>
+            <option value="">GUJRAT</option>
+            <option value="">RAJASTHAN</option>
+            <option value="">HARYANA</option>
+            <option value="">WEST BENGAL</option>
+        </select><br>
+    </label><br> 
+    <input type="submit" value=" SUBMIT " class="submit-btn">
+</form>
+    </SECtion>
+    <section id="qualification">
+        <h2>QUALIFICATION</h2>
+        <Table border="2" style="margin:auto; width: 90%; border-color: black; " >
+            <tr style="background-color: rgb(100, 100, 72); font-family: 'Times New Roman', Times, serif ;" >
+                <th>YEAR</th>
+                 <th>ACADEMIC</th>
+                  <th>SUBJECT</th>
+                   <th>INSTITUTE</th>
+                 <th>RESULT</th> 
+                
+            </tr>
+            <tr>
+                  <td>2026</td>
+                <td> Bachelor of Computer Application</td>
+                <td> Computer Application</td>
+                <td>Dhirendra Mahila P.G. College ,Varanasi</td>
+                <td>Passed</td>
+            </tr>
+            <tr>
+                <td>2023</td>
+                 <td>Senior Secondary 12th </td>
+                <td>Science (PCM)</td>
+                <td>Mahatma J F Public School,Varanasi</td>
+               <td>Passed</td>
+            </tr>
+            <tr>
+                <td>2021</td>
+                 <td>Swecondary 10th </td>
+                <td>Regular Subjects</td>
+                <td>Mahatma J F Public School,Varanasi</td>
+              <td>Passed</td>
+            </tr>
+            </Table><br>
+    </section>
+    <section style="background-color: rgb(73, 99, 121) ;" id="projects">
+         <h2>PROJECT</h2>
+        
+
+            <iframe   src="https://dmmv.co.in/" frameborder="0" width="33%" ></iframe>
+            <iframe src="https://www.mjfpskadipur.com/" frameborder="0" width="33%"   ></iframe>
+            <iframe src="https://www.mjfpskadipur.com/" frameborder="0" width="33%"  ></iframe>
+        
+    </section>
+    <footer style="background-color: rgb(104, 100, 100); text-align: center;" id="contact us">
+        <h3>Contact no.+91 8303440992</h3>
+        <h3>E-mail Id:ananyagupta11196@gmail.com</h3>
+        <h3> &copy;2025 Ananya Gupta.All rights reserved.</h3>
+    </footer>
+    
+</body>
+</html>
